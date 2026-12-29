@@ -110,4 +110,4 @@ jobs:
           name: m02-real-mcp-stdio-public-summary
           path: ${{ runner.temp }}/rea-m02-public/mcp-summary.json
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 90

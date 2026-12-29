@@ -97,4 +97,4 @@ jobs:
           name: m00-public-synthetic-custody-preflight
           path: ${{ runner.temp }}/rea-m00-public/preflight.json
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 90

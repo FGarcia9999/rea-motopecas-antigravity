@@ -129,4 +129,4 @@ jobs:
             ${{ runner.temp }}/p4-evaluator/public-alternative.json
             ${{ runner.temp }}/p4-evaluator/public-quality-summary.json
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 90

@@ -181,4 +181,4 @@ jobs:
         with:
           name: rea-wp2-smoke-local-evidence
           path: ${{ runner.temp }}/rea-wp2-smoke
-          retention-days: 14
+          retention-days: 90

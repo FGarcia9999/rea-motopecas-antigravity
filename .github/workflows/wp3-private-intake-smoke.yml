@@ -67,4 +67,4 @@ jobs:
           name: rea-private-intake-public-toy-summary
           path: ${{ runner.temp }}/rea-public-report/intake-redacted.json
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 90
